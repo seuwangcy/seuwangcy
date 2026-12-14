@@ -1,0 +1,24 @@
+name: Best Practice
+description: Document a reusable engineering or Issue-driven development practice.
+title: "[Best Practice] "
+labels: ["best-practice"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem & Context
+      description: What recurring problem does this address?
+    validations:
+      required: true
+  - type: textarea
+    id: practice
+    attributes:
+      label: Practice / Checklist
+      description: Concrete steps, conventions, or guardrails.
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      placeholder: Related issues, PRs, or docs

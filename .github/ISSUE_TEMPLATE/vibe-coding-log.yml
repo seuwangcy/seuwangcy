@@ -1,0 +1,24 @@
+name: Vibe Coding Log
+description: Record an experiment, workflow, or OSS contribution powered by Human × Agent collaboration.
+title: "[Vibe Coding] "
+labels: ["vibe-coding"]
+body:
+  - type: input
+    id: target
+    attributes:
+      label: Context / Target Repo
+      placeholder: e.g. owner/repo or local experiment
+  - type: textarea
+    id: symbiosis
+    attributes:
+      label: Human × Agent Collaboration
+      description: What did you drive (intent, constraints, review) vs. what did the Agent execute?
+    validations:
+      required: true
+  - type: textarea
+    id: takeaway
+    attributes:
+      label: Key Takeaways
+      description: What worked, what failed, and what is worth reusing?
+    validations:
+      required: true

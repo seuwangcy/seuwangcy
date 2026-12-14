@@ -1,0 +1,17 @@
+name: Knowledge Note
+description: Capture a technical insight, debugging note, or TIL.
+title: "[Note] "
+labels: ["knowledge"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Core Insight
+      description: What did you learn or verify?
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details / Snippets
+      description: Examples, commands, or reasoning.
